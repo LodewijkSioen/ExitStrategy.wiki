@@ -4,4 +4,5 @@
  * Routing
  * Modelbinding
  * Validation
+ * Bundling and Minification
 * Sharing MVC views with Webforms pages
