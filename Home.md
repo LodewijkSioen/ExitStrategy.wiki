@@ -2,7 +2,7 @@ Welcome to the ExitStrategy Wiki
 --------------------------------
 
 <p align="center">
-  <img src='https://raw.githubusercontent.com/LodewijkSioen/ExitStrategy/master/img/ISO_7010_E002_arrow.svg' alt='ExitStrategy Logo' />
+  <img src='https://raw.githubusercontent.com/LodewijkSioen/ExitStrategy/master/img/Icon_512.png' alt='ExitStrategy Logo' />
 </p>
 
 Here we will help you to upgrade your old Webforms app to the future of asp.net web development.
