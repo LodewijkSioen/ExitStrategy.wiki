@@ -6,3 +6,4 @@
  * Validation
  * Bundling and Minification
 * Sharing MVC views with Webforms pages
+* Sharing DI with Webforms pages
