@@ -17,6 +17,6 @@ In system.web\compilation:
 ````xml
 <add expressionPrefix="Object" type="ExitStrategy.ForWebforms.ObjectExpressionBuilder, ExitStrategy.ForWebforms, Version=1.0.0.0, Culture=neutral" />
 ````
-This will enable the [Object Expression](SharingMvcViews) on your Webfroms pages.
+This will enable the [New Object Expression](SharingMvcViews) on your Webfroms pages.
 
 There is an example of a web.config [in the testwebsite](https://github.com/LodewijkSioen/ExitStrategy/blob/master/src/TestWebsite/Web.config)
