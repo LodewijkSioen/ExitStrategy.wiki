@@ -5,6 +5,10 @@ Install ExitStrategy with Nuget:
 
     PM> Install-Package ExitStrategy.ForWebforms -Pre
 
+Your web.config file will automagically be updated by Nuget.
+
+OR
+
 Add the following elements to your Web.config:
 
 In system.web\pages\controls:
@@ -13,9 +17,9 @@ In system.web\pages\controls:
 ````
 This will give you access to the WebControls ExitStrategy provides.
 
-In system.web\compilation:
+In system.web\compilation\expressionBuilders:
 ````xml
-<add expressionPrefix="Object" type="ExitStrategy.ForWebforms.ObjectExpressionBuilder, ExitStrategy.ForWebforms, Version=1.0.0.0, Culture=neutral" />
+<add expressionPrefix="new" type="ExitStrategy.ForWebforms.NewObjectExpressionBuilder, ExitStrategy.ForWebforms" />
 ````
 This will enable the [New Object Expression](SharingMvcViews) on your Webfroms pages.
 
