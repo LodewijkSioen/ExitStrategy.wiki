@@ -1,5 +1,6 @@
-Using ExitStrategy to share even more concepts
-----------------------------------------------
+# Installation
+
+## Using Nuget
 
 Install ExitStrategy with Nuget:
 
@@ -7,9 +8,9 @@ Install ExitStrategy with Nuget:
 
 Your web.config file will automagically be updated by Nuget.
 
-OR
+## Manual Installation
 
-Add the following elements to your Web.config:
+Reference ```ExitStrategy.ForWebforms.dll``` from the Nuget package add the following elements to your ```Web.config```:
 
 In system.web\pages\controls:
 ````xml

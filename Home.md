@@ -1,21 +1,35 @@
-Welcome to the ExitStrategy Wiki
---------------------------------
+# Welcome to the ExitStrategy Wiki
 
 <p align="center">
   <img src='https://raw.githubusercontent.com/LodewijkSioen/ExitStrategy/master/img/Banner.png' alt='ExitStrategy Logo' />
 </p>
 
-Here we will help you to upgrade your old Webforms app to the future of asp.net web development.
+## What is ExitStrategy
 
-1. [Prerequisites](prerequisites)
-2. [How to add MVC to a Webforms project](AddMvcToWebforms)
-3. Shared concepts between MVC and Webforms<br />The following items can be shared between Webforms and Mvc out-of-the-box.
- 1. [Routing](Routing)
- 2. [Modelbinding](Modelbinding)
- 3. [Validation](Validation)
- 4. [Bundling and Minification](BundlingAndMinification)
-4. Using ExitStrategy to share even more concepts
- 1. [Using ExitStrategy](UsingExitStrategy)
- 2. [Sharing MVC views with Webforms pages](SharingMvcViews)
- 3. [Advanced Modelbinding](AdvancedModelBinding)
- 3. [Sharing DI with Webforms pages](SharingDI)
+A set of controls that will help you integrate Asp.net Mvc and Webforms in one project.
+
+## Installing Exitstrategy
+
+Make sure you are on .net 4.5 and Mvc 5. You can get the package from [Nuget](http://www.nuget.org/packages/ExitStrategy.ForWebforms)
+
+    PM> Install-Package ExitStrategy.ForWebforms -Pre
+
+Or follow the instructions for [manual installation](Installation)
+
+## Using ExitStrategy
+
+Simply use the controls in your webforms pages:
+
+````aspnet
+<mvc:Partial PartialViewName="Header" runat="server"/>
+````
+
+## Further Reading
+
+- [How to add MVC to a Webforms project](AddMvcToWebforms)
+- [Install ExitStrategy](Installation)
+- [Using the ExitStrategy Controls](UsingExitStrategyControls)
+- [Routing](Routing)
+- [Modelbinding](Modelbinding)
+- [Validation](Validation)
+- [Bundling and Minification](BundlingAndMinification)
