@@ -10,7 +10,7 @@ Partial Control
 ---------------
 You can specify the name of the view with the ``PartialViewName`` propery:
 
-````aspnet
+````aspx-cs
 <mvc:Partial PartialViewName="Header" runat="server"/>
 ````
 
@@ -24,6 +24,6 @@ There controls need three sets of data: a Model, a viewname and additional view 
 
 For example:
 
-````aspnet
+````aspx-cs
 <mvc:Editor ID="ModelBoundEditor" SelectMethod="GetModel" TemplateName="Table" AdditionalViewData='<%$new: {htmlAttributes = new {@class = "form-control"},} %>' runat="server" />
 ````
