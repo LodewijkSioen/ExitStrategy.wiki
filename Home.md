@@ -31,5 +31,4 @@ Simply use the controls in your webforms pages:
 - [Using the ExitStrategy Controls](UsingExitStrategyControls)
 - [Routing](Routing)
 - [Modelbinding](Modelbinding)
-- [Validation](Validation)
 - [Bundling and Minification](BundlingAndMinification)
