@@ -15,3 +15,4 @@ Manually:
 ````xml
  <add key="webpages:Enabled" value="true" />
 ````
+TODO: Add Default folders, Add web.config to Views folder
